@@ -1,5 +1,5 @@
 {
-  "name": "@a11ycraft/aria-announce",
+  "name": "@a11y_craft/aria-announce",
   "version": "1.0.1",
   "description": "Tiny, zero-dependency aria-live region manager for accessible screen reader announcements",
   "keywords": [

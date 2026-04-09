@@ -1,10 +1,10 @@
-# @nidhi-2610/aria-announce
+# @a11ycraft/aria-announce
 
 > Tiny, zero-dependency aria-live region manager for accessible screen reader announcements.
 
-[![npm version](https://img.shields.io/npm/v/@nidhi-2610/aria-announce)](https://www.npmjs.com/package/@nidhi-2610/aria-announce)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/@nidhi-2610/aria-announce)](https://bundlephobia.com/package/@nidhi-2610/aria-announce)
-[![license](https://img.shields.io/npm/l/@nidhi-2610/aria-announce)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@a11ycraft/aria-announce)](https://www.npmjs.com/package/@a11ycraft/aria-announce)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@a11ycraft/aria-announce)](https://bundlephobia.com/package/@a11ycraft/aria-announce)
+[![license](https://img.shields.io/npm/l/@a11ycraft/aria-announce)](./LICENSE)
 
 ## Why
 
@@ -20,17 +20,17 @@
 ## Install
 
 ```bash
-npm install @nidhi-2610/aria-announce
+npm install @a11ycraft/aria-announce
 # or
-yarn add @nidhi-2610/aria-announce
+yarn add @a11ycraft/aria-announce
 # or
-pnpm add @nidhi-2610/aria-announce
+pnpm add @a11ycraft/aria-announce
 ```
 
 ## Quick Start
 
 ```ts
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 
 announce('Your file has been saved.');
 ```
@@ -97,7 +97,7 @@ announce.destroy();
 ### Vanilla JS
 
 ```js
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 
 document.querySelector('#save-btn').addEventListener('click', async () => {
   await saveData();
@@ -112,7 +112,7 @@ document.querySelector('#delete-btn').addEventListener('click', () => {
 ### React
 
 ```tsx
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 
 function SaveButton() {
   const handleSave = async () => {
@@ -141,7 +141,7 @@ function showToast(message: string, type: 'info' | 'error') {
 
 ```vue
 <script setup>
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 
 async function handleSubmit() {
   await submitForm();
@@ -158,7 +158,7 @@ async function handleSubmit() {
 
 ```svelte
 <script>
-  import { announce } from '@nidhi-2610/aria-announce';
+  import { announce } from '@a11ycraft/aria-announce';
 
   async function handleUpload() {
     await upload();
@@ -172,7 +172,7 @@ async function handleSubmit() {
 ### With a loading state
 
 ```ts
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 
 async function fetchResults(query: string) {
   announce('Loading results...');
@@ -221,7 +221,7 @@ When you call `announce()`, it:
 Full TypeScript support with exported types:
 
 ```ts
-import { announce } from '@nidhi-2610/aria-announce';
+import { announce } from '@a11ycraft/aria-announce';
 import type { AnnounceOptions, AnnounceFunction } from 'aria-announce';
 
 const options: AnnounceOptions = {

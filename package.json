@@ -1,6 +1,6 @@
 {
   "name": "@a11y_craft/aria-announce",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Tiny, zero-dependency aria-live region manager for screen reader announcements (VoiceOver, NVDA, JAWS) — works with React, Vue, Svelte, and vanilla JS",
   "keywords": [
     "accessibility",

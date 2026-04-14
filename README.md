@@ -1,10 +1,14 @@
 # @a11y_craft/aria-announce
 
-> Tiny, zero-dependency aria-live region manager for accessible screen reader announcements.
+> Tiny, zero-dependency `aria-live` announcer for screen readers — works with React, Vue, Svelte, Angular, and vanilla JS.
 
 [![npm version](https://img.shields.io/npm/v/@a11y_craft/aria-announce)](https://www.npmjs.com/package/@a11y_craft/aria-announce)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@a11y_craft/aria-announce)](https://bundlephobia.com/package/@a11y_craft/aria-announce)
 [![license](https://img.shields.io/npm/l/@a11y_craft/aria-announce)](./LICENSE)
+
+**Screen reader support:** VoiceOver (macOS/iOS) · NVDA · JAWS · TalkBack (Android) · Narrator (Windows)
+
+**Framework support:** React · Vue · Svelte · Angular · vanilla JS · any DOM environment
 
 ## Why
 
@@ -197,6 +201,20 @@ When you call `announce()`, it:
 2. Queues the message with the chosen politeness level
 3. Clears the region, then sets the new message (forces screen readers to re-announce)
 4. Processes the queue sequentially so rapid calls don't drop announcements
+
+---
+
+## Screen Reader Compatibility
+
+`aria-announce` is tested and works with the major screen readers:
+
+| Screen Reader | Platform | Notes |
+|---------------|----------|-------|
+| VoiceOver | macOS, iOS | Both `polite` and `assertive` |
+| NVDA | Windows | Both `polite` and `assertive` |
+| JAWS | Windows | Both `polite` and `assertive` |
+| TalkBack | Android | `aria-live` supported |
+| Narrator | Windows | Both `polite` and `assertive` |
 
 ---
 
